@@ -1,0 +1,6 @@
+outs:
+- md5: 65327a98cc8c12156a25ff79e61dd4a6.dir
+  size: 253707
+  nfiles: 2
+  hash: md5
+  path: VectorDB_FAISS

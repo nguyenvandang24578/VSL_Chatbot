@@ -14,3 +14,5 @@ PDF/
 # IDE
 .vscode/
 .idea/
+/PDF
+/VectorDB_FAISS
