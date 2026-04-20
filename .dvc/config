@@ -2,3 +2,5 @@
     remote = myremote
 ['remote "myremote"']
     url = gdrive://1elX2Up3vqZNYKrWnMcDuKtqqJhNjkQEF
+['remote "origin"']
+    url = https://dagshub.com/nguyenvandang24578/VSL_Chatbot.dvc
